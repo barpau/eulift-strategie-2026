@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eulift.cz — E-mailová strategie 2026–2027</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+:root {
+  --color-bg-primary:      #000326;
+  --color-bg-elevated:     #0C0C42;
+  --color-bg-off-white:    #F7F7F5;
+  --color-surface-light:   #D2D2D2;
+  --color-text-primary:    #FFFFFF;
+  --color-text-secondary:  #A081D1;
+  --color-text-muted:      #A0A3BD;
+  --color-text-dark:       #000000;
+  --color-text-brand-dark: #092066;
+  --color-action-primary:  #0DD4CD;
+  --color-action-hover:    #16BECF;
+  --color-accent-purple:     #CB00D7;
+  --color-accent-mid-purple: #55289E;
+  --color-accent-shopify:  #96BF48;
+  --color-white-soft:      #F8F9F9;
+  --color-gray:            #686868;
+  --color-dark-gray:       #171A1C;
+  --font-heading: 'Kanit', system-ui, sans-serif;
+  --font-body:    'Montserrat', system-ui, sans-serif;
+  --font-size-body-sm: 14px;
+  --font-size-body:    16px;
+  --font-size-body-lg: 18px;
+  --font-size-h3:      24px;
+  --font-size-h2:      40px;
+  --font-size-h1:      56px;
+  --font-weight-regular:  400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+  --font-weight-bold:     700;
+  --line-height-tight:   1.1;
+  --line-height-heading: 1.2;
+  --line-height-body:    1.6;
+  --space-xs:  8px;
+  --space-sm:  16px;
+  --space-md:  24px;
+  --space-lg:  40px;
+  --space-xl:  80px;
+  --space-xxl: 120px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --shadow-sm: rgba(0, 0, 0, 0.2) 0px 3px 12px 0px;
+  --theme-panel-background: color-mix(in srgb, var(--color-bg-elevated) 80%, transparent);
+  --theme-link-color: var(--color-action-primary);
+  --theme-link-hover: var(--color-action-hover);
+  --theme-focus-ring: 0 0 0 3px color-mix(in srgb, var(--color-action-primary) 50%, transparent);
+  --component-gap-sm: 12px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: radial-gradient(
+      circle at top right,
+      color-mix(in srgb, var(--color-accent-purple) 16%, transparent),
+      transparent 32%
+    ),
+    linear-gradient(
+      180deg,
+      var(--color-bg-primary) 0%,
+      #0c0c42 52%,
+      var(--color-bg-primary) 100%
+    );
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-body);
+}
+
+.page        { max-width: 1100px; margin: 0 auto; padding: 72px 24px 100px; }
+section      { margin-bottom: 96px; }
+
+.section-header { margin-bottom: 40px; }
+.eyebrow {
+  display: inline-block;
+  color: var(--color-action-primary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 6vw, var(--font-size-h1));
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 4vw, var(--font-size-h2));
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-heading);
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+h3 {
+  font-family: var(--font-heading);
+  font-size: clamp(18px, 2.4vw, var(--font-size-h3));
+  font-weight: var(--font-weight-medium);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--color-text-primary);
+}
+p { color: var(--color-text-muted); line-height: var(--line-height-body); }
+
+/* ── Hero ── */
+.hero { padding: 40px 0 56px; }
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: color-mix(in srgb, var(--color-action-primary) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-action-primary) 35%, transparent);
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-action-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 28px;
+}
+.hero-badge .dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--color-action-primary);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.3); }
+}
+.hero-title { margin-bottom: 20px; }
+.hero-title span { color: var(--color-action-primary); }
+.hero-subtitle {
+  font-size: clamp(16px, 2vw, 20px);
+  color: var(--color-text-muted);
+  max-width: 640px;
+  margin-bottom: 48px;
+}
+.hero-meta {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+.hero-meta strong { color: var(--color-text-primary); }
+.hero-divider {
+  border: none;
+  border-top: 1px solid color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+  margin: 56px 0;
+}
+
+/* ── Metric grid ── */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+.metric-card {
+  background: var(--theme-panel-background);
+  border: 1px solid color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
+  position: relative;
+  overflow: hidden;
+}
+.metric-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-action-primary) 0%, var(--color-accent-purple) 100%);
+}
+.metric-card .metric-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: 10px;
+}
+.metric-card .metric-value {
+  font-family: var(--font-heading);
+  font-size: clamp(26px, 3.5vw, 38px);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.metric-card .metric-note {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+.metric-card .metric-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-top: 6px;
+}
+.metric-badge.positive { background: color-mix(in srgb, #22c55e 15%, transparent); color: #22c55e; }
+.metric-badge.warning  { background: color-mix(in srgb, #f59e0b 15%, transparent); color: #f59e0b; }
+.metric-badge.info     { background: color-mix(in srgb, var(--color-action-primary) 15%, transparent); color: var(--color-action-primary); }
+
+/* ── Two-col layout ── */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 680px) { .two-col { grid-template-columns: 1fr; } }
+.three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 820px) { .three-col { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .three-col { grid-template-columns: 1fr; } }
+
+/* ── Panel ── */
+.panel {
+  background: var(--theme-panel-background);
+  border: 1px solid color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+}
+.panel h3 { margin-bottom: 16px; }
+.panel p  { margin-bottom: 12px; }
+.panel p:last-child { margin-bottom: 0; }
+
+/* ── Insight banner ── */
+.insight-banner {
+  background: linear-gradient(135deg,
+    color-mix(in srgb, var(--color-action-primary) 8%, var(--color-bg-elevated)),
+    color-mix(in srgb, var(--color-accent-purple) 8%, var(--color-bg-elevated))
+  );
+  border: 1px solid color-mix(in srgb, var(--color-action-primary) 25%, transparent);
+  border-radius: var(--radius-md);
+  padding: 28px 32px;
+  margin-bottom: 24px;
+}
+.insight-banner .insight-icon { font-size: 28px; margin-bottom: 12px; }
+.insight-banner h3 { color: var(--color-action-primary); margin-bottom: 8px; }
+
+/* ── Product table ── */
+.product-table { width: 100%; border-collapse: collapse; }
+.product-table th {
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  padding: 8px 12px;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+}
+.product-table td {
+  padding: 12px 12px;
+  font-size: 14px;
+  color: var(--color-text-primary);
+  border-bottom: 1px solid color-mix(in srgb, var(--color-text-primary) 6%, transparent);
+  vertical-align: middle;
+}
+.product-table tr:last-child td { border-bottom: none; }
+.rank-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--color-accent-mid-purple) 30%, transparent);
+  color: var(--color-action-primary);
+  font-size: 11px;
+  font-weight: 700;
+}
+.rank-badge.gold { background: color-mix(in srgb, #f59e0b 20%, transparent); color: #f59e0b; }
+.rank-badge.silver { background: color-mix(in srgb, #94a3b8 20%, transparent); color: #94a3b8; }
+.rank-badge.bronze { background: color-mix(in srgb, #cd7f32 20%, transparent); color: #cd7f32; }
+.revenue-bar-wrap { position: relative; height: 6px; background: color-mix(in srgb, var(--color-text-primary) 8%, transparent); border-radius: 3px; width: 120px; }
+.revenue-bar { height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--color-action-primary), var(--color-accent-purple)); }
+
+/* ── Campaign table ── */
+.campaign-table { width: 100%; border-collapse: collapse; }
+.campaign-table th {
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  padding: 8px 10px;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+}
+.campaign-table td {
+  padding: 10px 10px;
+  font-size: 13px;
+  color: var(--color-text-primary);
+  border-bottom: 1px solid color-mix(in srgb, var(--color-text-primary) 6%, transparent);
+}
+.campaign-table tr:last-child td { border-bottom: none; }
+.pill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.pill-green  { background: color-mix(in srgb, #22c55e 15%, transparent); color: #22c55e; }
+.pill-teal   { background: color-mix(in srgb, var(--color-action-primary) 15%, transparent); color: var(--color-action-primary); }
+.pill-orange { background: color-mix(in srgb, #f59e0b 15%, transparent); color: #f59e0b; }
+.pill-purple { background: color-mix(in srgb, var(--color-accent-purple) 20%, transparent); color: #d875e0; }
+
+/* ── Monthly chart ── */
+.chart-wrap { overflow-x: auto; }
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 180px;
+  padding-bottom: 30px;
+  position: relative;
+  min-width: 600px;
+}
+.bar-chart::after {
+  content: "";
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+}
+.bar-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+}
+.bar {
+  width: 100%;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(180deg, var(--color-action-primary), color-mix(in srgb, var(--color-action-primary) 50%, var(--color-accent-purple)));
+  transition: opacity 0.2s;
+  cursor: default;
+  position: relative;
+}
+.bar.highlight { background: linear-gradient(180deg, #f59e0b, #d97706); }
+.bar-label {
+  position: absolute;
+  bottom: -22px;
+  font-size: 10px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+.bar-val {
+  position: absolute;
+  top: -18px;
+  font-size: 9px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+/* ── Strategy cards ── */
+.strategy-card {
+  background: var(--theme-panel-background);
+  border: 1px solid color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+}
+.strategy-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 100%;
+  height: 2px;
+}
+.strategy-card.card-teal::before   { background: linear-gradient(90deg, var(--color-action-primary), transparent); }
+.strategy-card.card-purple::before { background: linear-gradient(90deg, var(--color-accent-purple), transparent); }
+.strategy-card.card-orange::before { background: linear-gradient(90deg, #f59e0b, transparent); }
+.strategy-card.card-green::before  { background: linear-gradient(90deg, #22c55e, transparent); }
+.strategy-card .card-icon { font-size: 32px; margin-bottom: 16px; }
+.strategy-card h3 { margin-bottom: 10px; }
+.strategy-card p  { font-size: 14px; color: var(--color-text-muted); }
+
+.tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.tag {
+  background: color-mix(in srgb, var(--color-action-primary) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-action-primary) 20%, transparent);
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-action-primary);
+  letter-spacing: 0.05em;
+}
+
+/* ── Automation flow ── */
+.flow {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.flow-step {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.flow-line {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 36px;
+}
+.flow-dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--color-action-primary) 15%, transparent);
+  border: 2px solid var(--color-action-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-action-primary);
+  flex-shrink: 0;
+}
+.flow-dot.purple {
+  background: color-mix(in srgb, var(--color-accent-purple) 15%, transparent);
+  border-color: var(--color-accent-purple);
+  color: #d875e0;
+}
+.flow-connector {
+  width: 2px;
+  height: 28px;
+  background: linear-gradient(180deg, var(--color-action-primary), color-mix(in srgb, var(--color-action-primary) 20%, transparent));
+  margin: 0 auto;
+}
+.flow-content { padding: 4px 0 24px; }
+.flow-content h4 {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 4px;
+}
+.flow-content p { font-size: 13px; color: var(--color-text-muted); line-height: 1.5; }
+
+/* ── Timeline ── */
+.timeline { display: flex; flex-direction: column; gap: 0; }
+.tl-quarter {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 24px;
+  align-items: start;
+  padding-bottom: 32px;
+  position: relative;
+}
+.tl-quarter::before {
+  content: "";
+  position: absolute;
+  left: 50px;
+  top: 28px;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(180deg, var(--color-action-primary), transparent);
+  transform: translateX(-50%);
+}
+.tl-quarter:last-child::before { display: none; }
+.tl-label {
+  text-align: right;
+  padding-right: 24px;
+}
+.tl-label .quarter-name {
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-action-primary);
+}
+.tl-label .quarter-dates {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+.tl-dot {
+  position: absolute;
+  left: 50px;
+  top: 4px;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-action-primary);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-action-primary) 20%, transparent);
+}
+.tl-tasks { display: flex; flex-direction: column; gap: 8px; }
+.tl-task {
+  background: color-mix(in srgb, var(--color-bg-elevated) 60%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-text-primary) 8%, transparent);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-size: 13px;
+}
+.tl-task .task-title { color: var(--color-text-primary); font-weight: 500; margin-bottom: 2px; }
+.tl-task .task-desc { color: var(--color-text-muted); font-size: 12px; }
+.priority-dot {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.p-high   { background: #ef4444; }
+.p-medium { background: #f59e0b; }
+.p-low    { background: #22c55e; }
+
+/* ── Segment cards ── */
+.segment-card {
+  background: var(--theme-panel-background);
+  border: 1px solid color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+  border-radius: var(--radius-md);
+  padding: 24px;
+}
+.segment-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.segment-icon {
+  width: 44px; height: 44px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.seg-teal   { background: color-mix(in srgb, var(--color-action-primary) 15%, transparent); }
+.seg-purple { background: color-mix(in srgb, var(--color-accent-purple) 15%, transparent); }
+.seg-orange { background: color-mix(in srgb, #f59e0b 15%, transparent); }
+.seg-green  { background: color-mix(in srgb, #22c55e 15%, transparent); }
+.segment-card h3 { margin-bottom: 4px; }
+.segment-card .seg-subtitle { font-size: 12px; color: var(--color-text-muted); }
+.seg-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.seg-list li {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  padding-left: 16px;
+  position: relative;
+}
+.seg-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--color-action-primary);
+  font-size: 11px;
+}
+
+/* ── Warning box ── */
+.warning-box {
+  background: color-mix(in srgb, #f59e0b 8%, transparent);
+  border: 1px solid color-mix(in srgb, #f59e0b 30%, transparent);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-top: 24px;
+}
+.warning-box .w-icon { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
+.warning-box h4 { color: #f59e0b; font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+.warning-box p  { font-size: 13px; color: var(--color-text-muted); }
+
+/* ── Footer ── */
+.footer {
+  border-top: 1px solid color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+  padding-top: 32px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+.footer strong { color: var(--color-action-primary); }
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .tl-quarter { grid-template-columns: 80px 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ════════════════ HERO ════════════════ -->
+  <header class="hero">
+    <div class="hero-badge">
+      <span class="dot"></span>
+      Analýza dokončena 31. 3. 2026
+    </div>
+    <h1 class="hero-title">
+      Eulift.cz —<br><span>E-mailová strategie</span><br>2026–2027
+    </h1>
+    <p class="hero-subtitle">
+      Kompletní analýza Shopify + Ecomail dat a akční plán pro maximalizaci
+      email revenue, retenci zákazníků a automatizaci komunikace.
+    </p>
+    <div class="hero-meta">
+      <span>Klient: <strong>Eulift.cz / Gekkon international s.r.o.</strong></span>
+      <span>Platforma: <strong>Ecomail + Shopify</strong></span>
+      <span>Segment: <strong>B2B manipulační technika</strong></span>
+      <span>Datum analýzy: <strong>31. 3. 2026</strong></span>
+    </div>
+    <hr class="hero-divider" />
+  </header>
+
+  <!-- ════════════════ KLÍČOVÉ METRIKY ════════════════ -->
+  <section id="metriky">
+    <div class="section-header">
+      <span class="eyebrow">01 — Klíčové metriky</span>
+      <h2>Čísla, která definují<br>Eulift dnes</h2>
+    </div>
+
+    <div class="metrics-grid" style="margin-bottom: 20px;">
+      <div class="metric-card">
+        <div class="metric-label">Celkové tržby</div>
+        <div class="metric-value">55,6 M</div>
+        <div class="metric-note">CZK — všechny objednávky</div>
+        <div class="metric-badge info">historicky</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Tržby posledních 12 měs.</div>
+        <div class="metric-value">31,9 M</div>
+        <div class="metric-note">CZK (duben 2025 – březen 2026)</div>
+        <div class="metric-badge positive">↑ aktuální run-rate</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Průměrná hodnota objednávky</div>
+        <div class="metric-value">19 131</div>
+        <div class="metric-note">CZK — velmi vysoké AOV</div>
+        <div class="metric-badge info">B2B segment</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Průměrná LTV zákazníka</div>
+        <div class="metric-value">21 332</div>
+        <div class="metric-note">CZK — potenciál je vyšší</div>
+        <div class="metric-badge warning">jen 8,9 % vrátí se</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Počet zákazníků v DB</div>
+        <div class="metric-value">3 496</div>
+        <div class="metric-note">zákazníků v Shopify</div>
+        <div class="metric-badge info">+ 6 862 Ecomail</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Email revenue (tracked)</div>
+        <div class="metric-value">19,3 M</div>
+        <div class="metric-note">CZK — konverze z e-mailů</div>
+        <div class="metric-badge positive">~35 % z celku</div>
+      </div>
+    </div>
+
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-label">Avg. Open Rate (Ecomail)</div>
+        <div class="metric-value">31,5 %</div>
+        <div class="metric-note">průměr přes všechny kampaně</div>
+        <div class="metric-badge positive">↑ průměr branže 22 %</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Avg. Click Rate (Ecomail)</div>
+        <div class="metric-value">4,88 %</div>
+        <div class="metric-note">průměr přes všechny kampaně</div>
+        <div class="metric-badge positive">↑ průměr branže 2–3 %</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Jednonásobní kupující</div>
+        <div class="metric-value">91,1 %</div>
+        <div class="metric-note">2 376 z 2 608 kupujících</div>
+        <div class="metric-badge warning">obrovská příležitost</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Objednávky celkem (paid)</div>
+        <div class="metric-value">2 908</div>
+        <div class="metric-note">zaplacených objednávek</div>
+        <div class="metric-badge info">667 produktů</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Aktivní subscribers (Eulift)</div>
+        <div class="metric-value">6 862</div>
+        <div class="metric-note">Ecomail list „Eulift"</div>
+        <div class="metric-badge info">+ 6 911 Gekkon list</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Tržby posledních 90 dní</div>
+        <div class="metric-value">8,44 M</div>
+        <div class="metric-note">CZK — Q1 2026</div>
+        <div class="metric-badge positive">silný březen 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ KLÍČOVÉ INSIGHTY ════════════════ -->
+  <section id="insighty">
+    <div class="section-header">
+      <span class="eyebrow">02 — Klíčové insighty</span>
+      <h2>Co data říkají<br>o Eulift</h2>
+    </div>
+
+    <div class="insight-banner">
+      <div class="insight-icon">🚨</div>
+      <h3>Kritická příležitost: 91 % zákazníků nakoupilo jen jednou</h3>
+      <p>Z 2 608 zákazníků, kteří kdy nakoupili, se vrátilo pouhých 232 (8,9 %). Přitom jejich AOV je 19 131 Kč a průměrná LTV 21 332 Kč. Každý zachycený opakovaný nákup = obrovský zisk. Cílený retention program může dramaticky navýšit tržby bez nutnosti drahé akvizice.</p>
+    </div>
+
+    <div class="two-col">
+      <div class="insight-banner" style="margin-bottom: 0;">
+        <div class="insight-icon">📧</div>
+        <h3>Email je suverénní revenue kanál</h3>
+        <p>Z Ecomail kampaní pochází minimálně 19,3 M CZK (∼35 % celkových tržeb) — a to pouze v campaigns. Automations a post-purchase flow zatím chybí, takže reálný potenciál je výrazně vyšší. Kampaně dosahují 31,5 % OR a 4,88 % CR — vysoce nad průměrem branže.</p>
+      </div>
+      <div class="insight-banner" style="margin-bottom: 0; border-color: color-mix(in srgb, var(--color-accent-purple) 35%, transparent);">
+        <div class="insight-icon">🏆</div>
+        <h3>BLACK EDITION = hvězdná produktová řada</h3>
+        <p>Top 10 produktů generuje největší tržby a dominuje jim BLACK EDITION — paletové vozíky BF25 (4,39 M CZK, 667 ks) a CBD15J-LI-S (4,37 M CZK, 224 ks). Výprodejové kampaně dosahují konverzní hodnoty přes 5 M CZK v jedné kampani. Silná brandová identita.</p>
+      </div>
+    </div>
+
+    <div class="two-col" style="margin-top: 20px;">
+      <div class="panel">
+        <h3>⚡ Výprodeje = málo, ale výkonné</h3>
+        <p>Pouze 0,2 % objednávek využívá slevový kód — Eulift hraje na kvalitu a hodnotu. Přesto výprodejové kampaně (Extrémní výprodej skladů) generují rekordní výsledky. To je zdravý základ pro cílenou slev. strategii.</p>
+      </div>
+      <div class="panel">
+        <h3>🔄 Dvě značky, jeden e-mailový ekosystém</h3>
+        <p>Eulift (6 862 sub.) a Gekkon (6 911 sub.) sdílejí Ecomail účet. Kampaně jsou odesílány střídavě z obou listů. Je klíčové řídit deduplicitu a segmentaci, aby nedocházelo k přetížení stejných kontaktů.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ TOP PRODUKTY ════════════════ -->
+  <section id="produkty">
+    <div class="section-header">
+      <span class="eyebrow">03 — Produktová analýza</span>
+      <h2>Top produkty<br>podle tržeb</h2>
+    </div>
+
+    <div class="panel">
+      <table class="product-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Produkt</th>
+            <th>Tržby (CZK)</th>
+            <th>Prodáno ks</th>
+            <th>Podíl</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rank-badge gold">1</span></td>
+            <td>Paletový vozík BF25 – BLACK EDITION</td>
+            <td><strong>4 392 195</strong></td>
+            <td>667 ks</td>
+            <td><div class="revenue-bar-wrap"><div class="revenue-bar" style="width:100%"></div></div></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge silver">2</span></td>
+            <td>Paletový vozík CBD15J-LI-S BLACK EDITION</td>
+            <td><strong>4 369 400</strong></td>
+            <td>224 ks</td>
+            <td><div class="revenue-bar-wrap"><div class="revenue-bar" style="width:99%"></div></div></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge bronze">3</span></td>
+            <td>Paletový vozík DF20</td>
+            <td><strong>3 222 620</strong></td>
+            <td>538 ks</td>
+            <td><div class="revenue-bar-wrap"><div class="revenue-bar" style="width:73%"></div></div></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">4</span></td>
+            <td>Paletový vozík CBD15J-LI-S</td>
+            <td><strong>1 892 600</strong></td>
+            <td>97 ks</td>
+            <td><div class="revenue-bar-wrap"><div class="revenue-bar" style="width:43%"></div></div></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">5</span></td>
+            <td>Vysokozdvižný vozík SYC1520 BLACK EDITION</td>
+            <td><strong>1 711 400</strong></td>
+            <td>86 ks</td>
+            <td><div class="revenue-bar-wrap"><div class="revenue-bar" style="width:39%"></div></div></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">6</span></td>
+            <td>Vysokozdvižný vozík CDD1225J-LI BLACK EDITION</td>
+            <td><strong>1 374 800</strong></td>
+            <td>22 ks</td>
+            <td><div class="revenue-bar-wrap"><div class="revenue-bar" style="width:31%"></div></div></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">7</span></td>
+            <td>Paletový vozík CBD15J-LI3</td>
+            <td><strong>1 373 100</strong></td>
+            <td>69 ks</td>
+            <td><div class="revenue-bar-wrap"><div class="revenue-bar" style="width:31%"></div></div></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">8</span></td>
+            <td>Vysokozdvižný vozík CDD1525J-LI BLACK EDITION</td>
+            <td><strong>1 358 000</strong></td>
+            <td>20 ks</td>
+            <td><div class="revenue-bar-wrap"><div class="revenue-bar" style="width:31%"></div></div></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">9</span></td>
+            <td>Vysokozdvižný vozík CDD1220J-LI BLACK EDITION</td>
+            <td><strong>1 279 900</strong></td>
+            <td>21 ks</td>
+            <td><div class="revenue-bar-wrap"><div class="revenue-bar" style="width:29%"></div></div></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">10</span></td>
+            <td>Vysokozdvižný vozík CDD1530J-LI BLACK EDITION</td>
+            <td><strong>895 700</strong></td>
+            <td>13 ks</td>
+            <td><div class="revenue-bar-wrap"><div class="revenue-bar" style="width:20%"></div></div></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="warning-box">
+        <span class="w-icon">💡</span>
+        <div>
+          <h4>Email strategy implikace</h4>
+          <p>BLACK EDITION je jasný hvězdný produkt. Všechny kampaně zaměřené na BLACK EDITION (viz kampaň z 25. 11. 2025) dosahují výjimečné konverze. Doporučujeme: dedikovaná BLACK EDITION série e-mailů, launch nových modelů, sezónní promoakce BEd řady a upsell z BF25 na CBD15J-LI-S.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ VÝVOJ TRŽEB ════════════════ -->
+  <section id="trzby">
+    <div class="section-header">
+      <span class="eyebrow">04 — Vývoj tržeb</span>
+      <h2>Měsíční tržby<br>posledních 12 měsíců</h2>
+    </div>
+
+    <div class="panel">
+      <div class="chart-wrap">
+        <div class="bar-chart">
+          <!-- Heights based on values: max = 3,524,679 (March 2026) -->
+          <div class="bar-col">
+            <div class="bar" style="height: 70px;">
+              <span class="bar-val">2,48 M</span>
+              <span class="bar-label">Dub '25</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar" style="height: 69px;">
+              <span class="bar-val">2,45 M</span>
+              <span class="bar-label">Kvě '25</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar" style="height: 67px;">
+              <span class="bar-val">2,37 M</span>
+              <span class="bar-label">Čvn '25</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar" style="height: 62px;">
+              <span class="bar-val">2,19 M</span>
+              <span class="bar-label">Čvc '25</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar" style="height: 79px;">
+              <span class="bar-val">2,81 M</span>
+              <span class="bar-label">Srp '25</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar" style="height: 65px;">
+              <span class="bar-val">2,29 M</span>
+              <span class="bar-label">Zář '25</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar" style="height: 79px;">
+              <span class="bar-val">2,80 M</span>
+              <span class="bar-label">Říj '25</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar highlight" style="height: 99px;">
+              <span class="bar-val">3,49 M</span>
+              <span class="bar-label">Lis '25</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar" style="height: 74px;">
+              <span class="bar-val">2,63 M</span>
+              <span class="bar-label">Pro '25</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar" style="height: 76px;">
+              <span class="bar-val">2,68 M</span>
+              <span class="bar-label">Led '26</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar" style="height: 63px;">
+              <span class="bar-val">2,24 M</span>
+              <span class="bar-label">Úno '26</span>
+            </div>
+          </div>
+          <div class="bar-col">
+            <div class="bar highlight" style="height: 100px;">
+              <span class="bar-val">3,52 M</span>
+              <span class="bar-label">Bře '26</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p style="margin-top: 32px; font-size: 13px;">
+        <span style="display:inline-block; width:12px; height:12px; background:#f59e0b; border-radius:2px; margin-right:6px; vertical-align:middle;"></span>
+        Zvýrazněné sloupce (listopad 2025, březen 2026) odpovídají měsícům s výprodejovými kampaněmi — potvrzení silné korelace mezi emailovými kampaněmi a tržbami.
+      </p>
+    </div>
+  </section>
+
+  <!-- ════════════════ EMAIL KAMPANĚ ════════════════ -->
+  <section id="kampane">
+    <div class="section-header">
+      <span class="eyebrow">05 — Ecomail kampaně</span>
+      <h2>Výkon e-mailových<br>kampaní</h2>
+    </div>
+
+    <div class="metrics-grid" style="margin-bottom: 24px; grid-template-columns: repeat(4, 1fr);">
+      <div class="metric-card">
+        <div class="metric-label">Kampaně celkem</div>
+        <div class="metric-value">32</div>
+        <div class="metric-note">odeslaných kampaní</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Avg. Open Rate</div>
+        <div class="metric-value">31,5 %</div>
+        <div class="metric-note">vs. branž. průměr 22 %</div>
+        <div class="metric-badge positive">+43 %</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Avg. Click Rate</div>
+        <div class="metric-value">4,88 %</div>
+        <div class="metric-note">vs. branž. průměr 2,5 %</div>
+        <div class="metric-badge positive">+95 %</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Email revenue tracked</div>
+        <div class="metric-value">19,3 M</div>
+        <div class="metric-note">CZK z konverzí kampaní</div>
+        <div class="metric-badge positive">318 konverzí</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <table class="campaign-table">
+        <thead>
+          <tr>
+            <th>Datum</th>
+            <th>Kampaň</th>
+            <th>Příjemci</th>
+            <th>OR</th>
+            <th>CR</th>
+            <th>Konverze</th>
+            <th>Hodnota</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="white-space:nowrap; color: var(--color-text-muted); font-size:12px;">2025-02-04</td>
+            <td>Extrémní výprodej skladů <span class="pill pill-green">TOP</span></td>
+            <td>6 204</td>
+            <td><span class="pill pill-green">34,0 %</span></td>
+            <td><span class="pill pill-green">4,34 %</span></td>
+            <td>26</td>
+            <td><strong>5 094 866 Kč</strong></td>
+          </tr>
+          <tr>
+            <td style="white-space:nowrap; color: var(--color-text-muted); font-size:12px;">2025-02-04</td>
+            <td>Extrémní výprodej skladů (v2)</td>
+            <td>8 217</td>
+            <td><span class="pill pill-green">38,0 %</span></td>
+            <td><span class="pill pill-teal">4,48 %</span></td>
+            <td>24</td>
+            <td><strong>1 750 808 Kč</strong></td>
+          </tr>
+          <tr>
+            <td style="white-space:nowrap; color: var(--color-text-muted); font-size:12px;">2025-11-04</td>
+            <td>Slevy na vozíky — Black edition promo</td>
+            <td>7 072</td>
+            <td><span class="pill pill-teal">24,0 %</span></td>
+            <td><span class="pill pill-teal">2,0 %</span></td>
+            <td>33</td>
+            <td><strong>1 246 480 Kč</strong></td>
+          </tr>
+          <tr>
+            <td style="white-space:nowrap; color: var(--color-text-muted); font-size:12px;">2025-11-25</td>
+            <td>Paletové vozíky BLACK EDITION za rekordní ceny</td>
+            <td>6 860</td>
+            <td><span class="pill pill-teal">25,1 %</span></td>
+            <td><span class="pill pill-teal">2,53 %</span></td>
+            <td>19</td>
+            <td><strong>1 747 874 Kč</strong></td>
+          </tr>
+          <tr>
+            <td style="white-space:nowrap; color: var(--color-text-muted); font-size:12px;">2025-10-23</td>
+            <td>18 900 Kč — elektrický paleťák li-ion <span class="pill pill-orange">CENA</span></td>
+            <td>7 273</td>
+            <td><span class="pill pill-green">30,7 %</span></td>
+            <td><span class="pill pill-green">4,07 %</span></td>
+            <td>34</td>
+            <td><strong>1 552 987 Kč</strong></td>
+          </tr>
+          <tr>
+            <td style="white-space:nowrap; color: var(--color-text-muted); font-size:12px;">2026-03-05</td>
+            <td>Technika HELI nyní se slevou až 33 %</td>
+            <td>6 860</td>
+            <td><span class="pill pill-teal">25,3 %</span></td>
+            <td><span class="pill pill-teal">1,76 %</span></td>
+            <td>20</td>
+            <td><strong>986 467 Kč</strong></td>
+          </tr>
+          <tr>
+            <td style="white-space:nowrap; color: var(--color-text-muted); font-size:12px;">2026-02-24</td>
+            <td>Výkonný elektrický paleťák za 18 900 Kč</td>
+            <td>6 881</td>
+            <td><span class="pill pill-green">29,6 %</span></td>
+            <td><span class="pill pill-green">2,85 %</span></td>
+            <td>24</td>
+            <td><strong>656 038 Kč</strong></td>
+          </tr>
+          <tr>
+            <td style="white-space:nowrap; color: var(--color-text-muted); font-size:12px;">2025-12-02</td>
+            <td>CYBER BLACK EDITION — vysokozdvižný vozík v akci</td>
+            <td>6 728</td>
+            <td><span class="pill pill-green">35,2 %</span></td>
+            <td><span class="pill pill-teal">2,53 %</span></td>
+            <td>11</td>
+            <td><strong>642 558 Kč</strong></td>
+          </tr>
+          <tr>
+            <td style="white-space:nowrap; color: var(--color-text-muted); font-size:12px;">2026-03-24</td>
+            <td>Vyberte si jako první – 3 řešení pro váš sklad</td>
+            <td>6 862</td>
+            <td><span class="pill pill-teal">23,9 %</span></td>
+            <td><span class="pill pill-teal">0,79 %</span></td>
+            <td>9</td>
+            <td><strong>419 762 Kč</strong></td>
+          </tr>
+          <tr>
+            <td style="white-space:nowrap; color: var(--color-text-muted); font-size:12px;">2026-03-18</td>
+            <td>3 roky záruka na vysokozdvižné vozíky HELI</td>
+            <td>13 876</td>
+            <td><span class="pill pill-green">26,7 %</span></td>
+            <td><span class="pill pill-teal">1,82 %</span></td>
+            <td>9</td>
+            <td><strong>298 064 Kč</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ════════════════ SEGMENTACE ════════════════ -->
+  <section id="segmentace">
+    <div class="section-header">
+      <span class="eyebrow">06 — Segmentace zákazníků</span>
+      <h2>Zákaznické segmenty<br>a doporučená komunikace</h2>
+    </div>
+
+    <div class="two-col">
+      <div class="segment-card">
+        <div class="segment-header">
+          <div class="segment-icon seg-orange">🔥</div>
+          <div>
+            <h3>VIP zákazníci</h3>
+            <div class="seg-subtitle">Opakovaní kupující s vysokou hodnotou • ∼232 zákazníků (8,9 %)</div>
+          </div>
+        </div>
+        <ul class="seg-list">
+          <li>Personalizované nabídky nových modelů před veřejným launche</li>
+          <li>Exkluzivní early-bird přístup k výprodejům</li>
+          <li>Proaktivní servisní připomínky a prodloužení záruky</li>
+          <li>Speciální péče — dedikovaný obchodní zástupce, prioritní kontakt</li>
+          <li>Cross-sell: příslušenství, náhradní díly, baterie, servisní balíčky</li>
+        </ul>
+        <div class="tag-list">
+          <span class="tag">Frekvence: 2× měsíčně</span>
+          <span class="tag">Tón: exkluzivní</span>
+        </div>
+      </div>
+      <div class="segment-card">
+        <div class="segment-header">
+          <div class="segment-icon seg-teal">💡</div>
+          <div>
+            <h3>Jednonásobní kupující</h3>
+            <div class="seg-subtitle">Zákazníci s 1 nákupem • ∼2 376 zákazníků (91,1 %)</div>
+          </div>
+        </div>
+        <ul class="seg-list">
+          <li>Post-purchase série: setup guide, tipy k obsluze, bezpečnost</li>
+          <li>Servisní připomínka po 6 měsících od nákupu</li>
+          <li>Doporučení komplementárních produktů (baterie, příslušenství)</li>
+          <li>12měsíční výroční e-mail: „Jak funguje váš vozík?"</li>
+          <li>Re-engagement při příležitosti výprodeje</li>
+        </ul>
+        <div class="tag-list">
+          <span class="tag">Frekvence: 1× měsíčně</span>
+          <span class="tag">Tón: edukační</span>
+        </div>
+      </div>
+      <div class="segment-card">
+        <div class="segment-header">
+          <div class="segment-icon seg-purple">😴</div>
+          <div>
+            <h3>Neaktivní zákazníci (win-back)</h3>
+            <div class="seg-subtitle">Nakoupili 12+ měsíců zpět • cca 1 800+ zákazníků</div>
+          </div>
+        </div>
+        <ul class="seg-list">
+          <li>Win-back flow: 3 e-maily v průběhu 45 dní</li>
+          <li>Email 1: „Jak slouží váš vozík?" — soft engagement</li>
+          <li>Email 2: Novinky + aktuální akce se silným CTÁ</li>
+          <li>Email 3: Poslední šance — omezená nabídka</li>
+          <li>Po neotevření: přesun do cold segmentu (čistění DB)</li>
+        </ul>
+        <div class="tag-list">
+          <span class="tag">Trigger: 365 dní od poslední obj.</span>
+          <span class="tag">Tón: přátelský</span>
+        </div>
+      </div>
+      <div class="segment-card">
+        <div class="segment-header">
+          <div class="segment-icon seg-green">🆕</div>
+          <div>
+            <h3>Noví subscribers (nekonvertovali)</h3>
+            <div class="seg-subtitle">V e-mail DB, ale bez objednávky • ∼4 000+ kontaktů</div>
+          </div>
+        </div>
+        <ul class="seg-list">
+          <li>Welcome série: 5 e-mailů během 14 dní</li>
+          <li>Edukační obsah: jak vybrat vozík, typy baterií, porovnání</li>
+          <li>Social proof: reference zákazníků, případové studie</li>
+          <li>Výzva k akci: katalog ke stažení, srovnávací kalkulačka</li>
+          <li>Remarketing: návrat na prohlíženou kategorii</li>
+        </ul>
+        <div class="tag-list">
+          <span class="tag">Trigger: přihlášení k newsletteru</span>
+          <span class="tag">Tón: odborný</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ AUTOMATION FLOWS ════════════════ -->
+  <section id="automations">
+    <div class="section-header">
+      <span class="eyebrow">07 — Automation flows</span>
+      <h2>Automatizace, které<br>chybí a přinesou revenue</h2>
+    </div>
+
+    <div class="two-col">
+      <div class="panel">
+        <h3 style="margin-bottom: 20px;">🚀 Welcome série (nový subscriber)</h3>
+        <div class="flow">
+          <div class="flow-step">
+            <div class="flow-line">
+              <div class="flow-dot">1</div>
+              <div class="flow-connector"></div>
+            </div>
+            <div class="flow-content">
+              <h4>Ihned po přihlášení — Uvítací e-mail</h4>
+              <p>Potvrzení odběru, přehled co zákazník dostane, odkaz na e-shop a bestsellery. Představení značky.</p>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-line">
+              <div class="flow-dot">2</div>
+              <div class="flow-connector"></div>
+            </div>
+            <div class="flow-content">
+              <h4>Den 3 — Jak vybrat správný vozík?</h4>
+              <p>Edukační obsah: rozdíl mezi ručními, elektrickými a vysokozdvižnými vozíky. CTA na průvodce výběrem.</p>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-line">
+              <div class="flow-dot">3</div>
+              <div class="flow-connector"></div>
+            </div>
+            <div class="flow-content">
+              <h4>Den 7 — BLACK EDITION showcase</h4>
+              <p>Představení hvězdné produktové řady s benefity, cenou a sociálním důkazem (reference zákazníků).</p>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-line">
+              <div class="flow-dot">4</div>
+              <div class="flow-connector"></div>
+            </div>
+            <div class="flow-content">
+              <h4>Den 10 — Proč Eulift? (trust builder)</h4>
+              <p>Záruka 3 roky, servisní síť, HELI brand, zákaznická podpora. Budování důvěry před první konverzí.</p>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-line">
+              <div class="flow-dot">5</div>
+            </div>
+            <div class="flow-content">
+              <h4>Den 14 — Pobídka k první objednávce</h4>
+              <p>Konkrétní volání k akci s aktuální nabídkou, příp. omezená výhoda (doprava zdarma, balíček). Poslední push před ukončením welcome série.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <div class="panel">
+          <h3 style="margin-bottom: 16px;">🛒 Post-purchase flow</h3>
+          <div class="flow">
+            <div class="flow-step">
+              <div class="flow-line">
+                <div class="flow-dot purple">1</div>
+                <div class="flow-connector" style="background: linear-gradient(180deg, var(--color-accent-purple), transparent);"></div>
+              </div>
+              <div class="flow-content">
+                <h4>Ihned — Potvrzení a radost z nákupu</h4>
+                <p>Transakční e-mail + informace o doručení, záruční podmínky, kontakt na servis.</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <div class="flow-line">
+                <div class="flow-dot purple">2</div>
+                <div class="flow-connector" style="background: linear-gradient(180deg, var(--color-accent-purple), transparent);"></div>
+              </div>
+              <div class="flow-content">
+                <h4>Den 7 — Jak na správnou obsluhu</h4>
+                <p>Manuál k produktu, video průvodce, tipy pro bezpečný provoz.</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <div class="flow-line">
+                <div class="flow-dot purple">3</div>
+                <div class="flow-connector" style="background: linear-gradient(180deg, var(--color-accent-purple), transparent);"></div>
+              </div>
+              <div class="flow-content">
+                <h4>Den 30 — Cross-sell příslušenství</h4>
+                <p>Náhradní baterie, ochranné kryty, servisní sady. Kontext: „K vašemu BF25 se hodí…"</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <div class="flow-line">
+                <div class="flow-dot purple">4</div>
+              </div>
+              <div class="flow-content">
+                <h4>Měsíc 6 — Servisní připomínka</h4>
+                <p>„Čas na servisní prohlídku" — připomínka s CTA na servis nebo objednání nového vozíku pro rozrůstající se tým.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3 style="margin-bottom: 12px;">♻️ Win-back flow (lapsed customers)</h3>
+          <p style="font-size: 13px; margin-bottom: 14px;">Trigger: 365 dní bez objednávky</p>
+          <div class="flow">
+            <div class="flow-step">
+              <div class="flow-line">
+                <div class="flow-dot">1</div>
+                <div class="flow-connector"></div>
+              </div>
+              <div class="flow-content">
+                <h4>Jak slouží váš vozík?</h4>
+                <p style="font-size: 13px;">Soft engagement, zjišťování spokojenosti, novinky v produktovém portfoliu.</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <div class="flow-line">
+                <div class="flow-dot">2</div>
+                <div class="flow-connector"></div>
+              </div>
+              <div class="flow-content">
+                <h4>+14 dní — Rozrůstáte se? Máme pro vás řešení.</h4>
+                <p style="font-size: 13px;">Nová vozidla, fleet management, nabídka výkupu starého vozíku za nový.</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <div class="flow-line">
+                <div class="flow-dot">3</div>
+              </div>
+              <div class="flow-content">
+                <h4>+30 dní — Poslední šance</h4>
+                <p style="font-size: 13px;">Silná nabídka s časovým omezením. Pokud neotevřou → přesun do cold segmentu.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="warning-box" style="margin-top: 24px;">
+      <span class="w-icon">⚠️</span>
+      <div>
+        <h4>Současný stav automations</h4>
+        <p>API endpoint automations vrátil 403 — buď nejsou nastaveny, nebo nemají API přístup. Doporučujeme nejprve implementovat Post-purchase flow (nejvyšší ROI) a Welcome sérii. Ecomail umožňuje tyto automations nastavit v rozhraní bez potřeby API.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ STRATEGIE ════════════════ -->
+  <section id="strategie">
+    <div class="section-header">
+      <span class="eyebrow">08 — Marketingová strategie</span>
+      <h2>Strategická doporučení<br>pro email marketing</h2>
+    </div>
+
+    <div class="three-col" style="margin-bottom: 20px;">
+      <div class="strategy-card card-teal">
+        <div class="card-icon">🎯</div>
+        <h3>Retention first</h3>
+        <p>91 % jednonásobných kupujících je kritická čísla. Primárním cílem pro 2026 musí být zvýšení retence. Každé 1 % nárůstu repeat rate = desítky dalších objednávek při AOV 19k Kč.</p>
+        <div class="tag-list">
+          <span class="tag">Post-purchase flow</span>
+          <span class="tag">Win-back</span>
+          <span class="tag">Servis připomínky</span>
+        </div>
+      </div>
+      <div class="strategy-card card-purple">
+        <div class="card-icon">📊</div>
+        <h3>Segmentace a personalizace</h3>
+        <p>Ukončit broadcast emailing pro celý list. Rozdělení na: VIP, jednonásobní, neaktivní, leads. Každý segment dostává relevantní obsah ve správnou dobu.</p>
+        <div class="tag-list">
+          <span class="tag">RFM segmentace</span>
+          <span class="tag">Behaviorální triggery</span>
+          <span class="tag">Produktová segm.</span>
+        </div>
+      </div>
+      <div class="strategy-card card-orange">
+        <div class="card-icon">💰</div>
+        <h3>Výprodejové kampaně 2× ročně</h3>
+        <p>Data jasně ukazují, že výprodejové kampaně generují extrémní konverze (až 5M Kč za jednu kampaň). Plánovat dva velké výprodeje: Q2 (jaro) a Q4 (Black Friday).</p>
+        <div class="tag-list">
+          <span class="tag">Black Friday</span>
+          <span class="tag">Jarní výprodej</span>
+          <span class="tag">BLACK EDITION promo</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="three-col">
+      <div class="strategy-card card-green">
+        <div class="card-icon">📅</div>
+        <h3>Pravidelný editorial calendar</h3>
+        <p>Frekvence 2–3 kampaně/měsíc se střídáním témat: produktové novinky, edukace, servisní obsah, akce. Vyhnout se „tichu" a pak náhlé vlně spamování.</p>
+        <div class="tag-list">
+          <span class="tag">Edukace</span>
+          <span class="tag">Produktové novinky</span>
+          <span class="tag">Sezónní</span>
+        </div>
+      </div>
+      <div class="strategy-card card-teal">
+        <div class="card-icon">🔗</div>
+        <h3>Gekkon / Eulift synergie</h3>
+        <p>Jasné oddělení komunikace Eulift (e-shop) vs. Gekkon (B2B velkoobchod). Deduplicita listů, jednotná databáze kontaktů, ale segmentovaná komunikace dle zdroje.</p>
+        <div class="tag-list">
+          <span class="tag">Deduplicita</span>
+          <span class="tag">Brand separace</span>
+          <span class="tag">Unified CDP</span>
+        </div>
+      </div>
+      <div class="strategy-card card-purple">
+        <div class="card-icon">🛠️</div>
+        <h3>Servisní e-mailing</h3>
+        <p>Průmyslová technika vyžaduje pravidelný servis — to je unikátní příležitost pro Eulift. Servisní připomínky, nabídky prodloužení záruky a preventivní prohlídky jako emailový produkt.</p>
+        <div class="tag-list">
+          <span class="tag">Servisní flow</span>
+          <span class="tag">Záruka extension</span>
+          <span class="tag">Sezónní servis</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ AKČNÍ PLÁN 365 DNÍ ════════════════ -->
+  <section id="akcni-plan">
+    <div class="section-header">
+      <span class="eyebrow">09 — Akční plán</span>
+      <h2>365 dní — konkrétní<br>kroky a priority</h2>
+    </div>
+    <p style="margin-bottom: 40px; max-width: 640px;">
+      <span class="priority-dot p-high"></span>Vysoká priorita &nbsp;&nbsp;
+      <span class="priority-dot p-medium"></span>Střední priorita &nbsp;&nbsp;
+      <span class="priority-dot p-low"></span>Nízká priorita
+    </p>
+
+    <div class="timeline">
+
+      <!-- Q2 2026 -->
+      <div class="tl-quarter">
+        <div class="tl-label">
+          <div class="tl-dot"></div>
+          <div class="quarter-name">Q2 2026</div>
+          <div class="quarter-dates">Duben – Červen</div>
+        </div>
+        <div class="tl-tasks">
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-high"></span>Implementace Post-purchase flow v Ecomail</div>
+            <div class="task-desc">Nastavit 4-krokovou automatizaci (potvrzení → obsluha → cross-sell → servis připomínka). Nejvyšší ROI ze všech automations.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-high"></span>Welcome série pro nové odběratele</div>
+            <div class="task-desc">5 e-mailů v průběhu 14 dní. Edukace, BLACK EDITION showcase, trust building, first-purchase incentive.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-high"></span>Segmentace listů v Ecomail</div>
+            <div class="task-desc">Vytvořit segmenty: Zákazníci (nakoupili), Leads (nekonvertovali), VIP (2+ nákupy), Neaktivní (12m+ bez otevření).</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-medium"></span>Jarní výprodej kampaň — duben/květen</div>
+            <div class="task-desc">Inspirovat se úspěchem Extrémního výprodeje (5M+ Kč). Cílit na BLACK EDITION a elektrické paleťáky. Plánovat A/B test subject line.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-medium"></span>Deduplicita Eulift + Gekkon listů</div>
+            <div class="task-desc">Identifikovat kontakty v obou listech, rozhodnout o preferenci komunikace. Snížit riziko přetížení kontaktů.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-low"></span>Nastavení UTM tracking pro všechny kampaně</div>
+            <div class="task-desc">Jednotný UTM systém pro Google Analytics + Shopify reporting. Umožní přesnější atribuci email revenue.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q3 2026 -->
+      <div class="tl-quarter">
+        <div class="tl-label">
+          <div class="tl-dot"></div>
+          <div class="quarter-name">Q3 2026</div>
+          <div class="quarter-dates">Červenec – Září</div>
+        </div>
+        <div class="tl-tasks">
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-high"></span>Win-back flow pro neaktivní zákazníky</div>
+            <div class="task-desc">Automatická 3-emailová série pro zákazníky s 12m+ bez objednávky. Cca 1 800 kontaktů — obrovská příležitost k reaktivaci.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-high"></span>Servisní e-mailing — letní připomínka</div>
+            <div class="task-desc">„Léto je ideální čas na servis" — kampaň cílená na zákazníky s nákupem 6–18 měsíců zpět. Nabídka servisního balíčku.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-medium"></span>Produktová edukační série (3 e-maily)</div>
+            <div class="task-desc">„Jak vybrat správnou baterii", „Manuální vs. elektrický paleťák — kdy co vybrat", „Proč BLACK EDITION stojí za to". Budování autority.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-medium"></span>A/B testování subject lines</div>
+            <div class="task-desc">Systematické testování: emoji vs. bez emoji, otázka vs. výhoda, číselné vs. popisné. Cíl: zvýšit OR z 31,5 % na 35 %+.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-medium"></span>Optimalizace send time</div>
+            <div class="task-desc">Analýza dat z Ecomail pro ideální den/hodinu odeslání pro B2B zákazníky (testovat Út-Čt ráno 8-9h vs. 10-11h).</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-low"></span>Case study e-mail — referenční zákazník</div>
+            <div class="task-desc">Rozhovor s existujícím zákazníkem, jak využívá Eulift techniku. Trust signal pro leads, kteří dosud nekonvertovali.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q4 2026 -->
+      <div class="tl-quarter">
+        <div class="tl-label">
+          <div class="tl-dot"></div>
+          <div class="quarter-name">Q4 2026</div>
+          <div class="quarter-dates">Říjen – Prosinec</div>
+        </div>
+        <div class="tl-tasks">
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-high"></span>Black Friday / CYBER BLACK EDITION kampaň</div>
+            <div class="task-desc">Strategicky největší kampaň roku. 3-fázová příprava: teasing (–7d), launch (BF), follow-up (Cyber Monday). Cíl: překonat 5M Kč konverze z únorového výprodeje.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-high"></span>VIP pre-sale pro opakované zákazníky</div>
+            <div class="task-desc">48h před veřejným spuštěním BF dát VIP zákazníkům exkluzivní přístup. Buduje loajalitu a generuje první konverze.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-medium"></span>Vánoční B2B kampaň — firemní dárky/vybavení</div>
+            <div class="task-desc">„Investujte před koncem roku do firemního vybavení." Daňové odpisy jako argument. Cílení na segment B2B bez nákupu v Q4.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-medium"></span>Newsletter šablona — redesign</div>
+            <div class="task-desc">Aktualizace email šablon na moderní design, mobile-first přístup, jasné CTA bloky. Testování nové šablony vs. stávající.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-low"></span>Výroční hodnocení zákazníků (NPS)</div>
+            <div class="task-desc">Jednoduchý NPS e-mail na zákazníky s nákupem v roce 2026. Zpětná vazba + příležitost reaktivace neaktivních zákazníků.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q1 2027 -->
+      <div class="tl-quarter">
+        <div class="tl-label">
+          <div class="tl-dot"></div>
+          <div class="quarter-name">Q1 2027</div>
+          <div class="quarter-dates">Leden – Březen</div>
+        </div>
+        <div class="tl-tasks">
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-high"></span>Zimní výprodej — leden (inspirace únorovým výprodejem 2025)</div>
+            <div class="task-desc">Historicky únorový výprodej přinesl 5+ M Kč. Zopakovat s lepší segmentací, A/B testy, a rozšířenou publicitou na Gekkon listu.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-high"></span>Roční analýza a optimalizace</div>
+            <div class="task-desc">Vyhodnocení: repeat rate, email revenue, open rates, konverze per segment. Nastavení cílů pro 2027 a úprava strategie.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-medium"></span>Jarní servis kampaň — březen</div>
+            <div class="task-desc">Opakování úspěšné kampaně „Jaro = čas na servis" z března 2026. Cílení na zákazníky s nákupem 12–18 měsíců zpět.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-medium"></span>Rozšíření do SMS / WhatsApp pro VIP segment</div>
+            <div class="task-desc">Pro B2B VIP zákazníky s vysokou hodnotou přidat SMS nebo WhatsApp kanál pro urgentní servisní komunikaci a exkluzivní nabídky.</div>
+          </div>
+          <div class="tl-task">
+            <div class="task-title"><span class="priority-dot p-low"></span>Personalizace na základě produktové kategorie</div>
+            <div class="task-desc">Zákazníci paleťáků dostávají obsah o paleťácích, zákazníci vysokozdvižných vozíků — odpovídající obsah. Ecomail custom fields pro segmentaci.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════ KPIs ════════════════ -->
+  <section id="kpis">
+    <div class="section-header">
+      <span class="eyebrow">10 — Cílové KPIs</span>
+      <h2>Co měřit a čeho<br>dosáhnout do 12 měsíců</h2>
+    </div>
+
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-label">Cíl: Open Rate</div>
+        <div class="metric-value">35 %</div>
+        <div class="metric-note">Dnes: 31,5 % → cíl +3,5 pp</div>
+        <div class="metric-badge info">A/B testy SL</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Cíl: Click Rate</div>
+        <div class="metric-value">5,5 %</div>
+        <div class="metric-note">Dnes: 4,88 % → cíl +0,6 pp</div>
+        <div class="metric-badge info">Lepší CTA design</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Cíl: Repeat rate</div>
+        <div class="metric-value">15 %</div>
+        <div class="metric-note">Dnes: 8,9 % → cíl +6,1 pp</div>
+        <div class="metric-badge warning">retention flow</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Cíl: Email revenue</div>
+        <div class="metric-value">26 M</div>
+        <div class="metric-note">CZK — cíl +35 % YoY</div>
+        <div class="metric-badge positive">automations + kampane</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Cíl: Průměrná LTV</div>
+        <div class="metric-value">28 000</div>
+        <div class="metric-note">CZK — cíl +31 % vs. dnes</div>
+        <div class="metric-badge info">cross-sell + upsell</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Cíl: Aktivní subscribers</div>
+        <div class="metric-value">9 000</div>
+        <div class="metric-note">Dnes: 6 862 → cíl +31 %</div>
+        <div class="metric-badge info">organický růst DB</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ FOOTER ════════════════ -->
+  <footer class="footer">
+    <p>Strategie generována automaticky na základě dat z <strong>Shopify</strong> (4 271 objednávek, 3 496 zákazníků, 667 produktů) a <strong>Ecomail</strong> (32 kampaní, 6 862 subscribers, 19,3 M CZK email revenue).</p>
+    <p style="margin-top: 8px;">Vytvořeno: <strong>31. 3. 2026</strong> · Aethero Emailové studio · Platná pro: <strong>Eulift.cz / Gekkon international s.r.o.</strong></p>
+  </footer>
+
+</div>
+</body>
+</html>
